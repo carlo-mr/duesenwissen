@@ -2,9 +2,9 @@
 id: petg-kontaktschicht
 slug: petg-kontaktschicht-unter-pla
 kind: wissen
-title: "PETG unter PLA: glatter, aber nicht ohne Reste."
-description: "Ein dokumentierter Vergleich mit PLA-Stütze und PETG-Kontaktschicht: glatte Unterseite, anhaftende Reste und zusätzlicher Aufwand."
-answer: "Beim dokumentierten Test wurde die Unterseite mit PETG-Kontaktschicht sehr glatt. Gleichzeitig blieben PETG-Reste hängen. Der Versuch zeigt einen konkreten Nutzen und einen ebenso konkreten Nachteil."
+title: "PETG als Kontaktschicht unter PLA: mein erster Versuch"
+description: "Ich habe eine PETG-Restspule für die Kontaktschicht unter einem PLA-Teil verwendet. Die Unterseite wurde glatt, beim Ablösen blieben aber Reste hängen."
+answer: "Meine PETG-Spule war fast leer. Für diesen Versuch habe ich das PETG nur für die oberste Schicht der Stütze verwendet. Die Unterseite wurde sehr glatt, allerdings gingen nicht alle PETG-Reste so leicht ab wie gehofft."
 category: stuetzen
 tags: [pla, petg, stuetzen, p2s]
 videoIds: [I-120]
@@ -12,7 +12,7 @@ related: [farbwechsel-abfall]
 state: draft
 image: /media/pla-petg.webp
 imageAlt: "Teil B des Stützversuchs auf der Druckplatte, mit sichtbarer Stützstruktur unter dem oberen Teil"
-imageCaption: "Teil B auf der Druckplatte. Eigene Aufnahme aus dem Stützversuch; das Bild zeigt noch nicht die Unterseite nach dem Entfernen."
+imageCaption: "Teil B noch auf der Druckplatte, bevor ich die Stütze entfernt habe."
 readingMinutes: 3
 context:
   - label: Vergleich
@@ -20,7 +20,7 @@ context:
   - label: Beobachtung
     value: Glatte Unterseite, anhaftende Reste
   - label: Stand
-    value: Dokumentierter Einzelversuch
+    value: Erster Versuch
 sources:
   - title: "Düsenwissen auf YouTube"
     url: https://www.youtube.com/@D%C3%BCsenwissen
@@ -28,26 +28,24 @@ sources:
 
 ## Eine Restspule mit einer neuen Aufgabe
 
-Der Ausgangspunkt dieses Versuchs war eine fast leere PETG-Spule. Statt ein ganzes Modell daraus zu drucken, wurde das PETG nur an der Kontaktfläche zwischen Stütze und PLA-Modell verwendet.
+Auf der PETG-Spule waren vielleicht noch 15 Gramm. Für ein ganzes Teil war mir das zu wenig. Für eine Kontaktschicht zwischen Stütze und PLA-Modell brauchte ich deutlich weniger Material.
 
-Der dokumentierte Vergleich hat zwei Varianten: **Teil A mit PLA-Stütze** und **Teil B mit PETG als oberster Kontaktschicht**. Die Beobachtungen stammen aus dem Nutzerbericht und dem aufgenommenen Vergleich.
+Ich habe zwei Varianten gedruckt: **Teil A mit einer PLA-Stütze** und **Teil B mit PETG als oberster Kontaktschicht**. Für die zweite Variante schlug Bambu Studio eine geschlossene Kontaktschicht ohne Abstand zum Modell vor.
 
 ## Was an der Unterseite zu sehen war
 
-Die Unterseite von Teil B wurde im Nutzerbericht als sehr glatt beschrieben. Das Entfernen der Stütze funktionierte, aber das PETG hielt stellenweise stärker als erwartet. Einige Reste blieben hängen.
+Die Unterseite von Teil B war sehr glatt. Die Stütze ging gut ab, das PETG hielt an manchen Stellen aber fester als gehofft. Ein paar Reste blieben hängen. Für die Aufnahme hatte ich außerdem nicht das richtige Werkzeug zur Hand.
 
-Diese beiden Beobachtungen gehören zusammen. Aus einer glatten Unterseite wird deshalb keine pauschale Empfehlung für jedes Modell. Der Versuch ist auch kein Test der Festigkeit oder Langzeithaltbarkeit.
+Für diese flache Auflagefläche fand ich das Ergebnis trotzdem lohnend. Braucht eine andere Form PETG-Kontaktschichten auf mehreren Höhen, kommen allerdings weitere Materialwechsel dazu.
 
 ## Der zusätzliche Aufwand im Slicer
 
-Die dokumentierte Slicer-Vorschau nennt **1,4 Gramm PETG**, **zwei Filamentwechsel**, **knapp acht Gramm Abfall** und **gut zwanzig Minuten zusätzliche Zeit**. Das sind Schätzwerte für dieses konkrete Projekt, keine gewogenen Mengen oder gemessenen Druckzeiten.
+Laut Slicer brauchte die Variante **1,4 Gramm PETG**. Dazu kamen **zwei Filamentwechsel**, **knapp acht Gramm Abfall** und **gut zwanzig Minuten zusätzliche Druckzeit**.
 
-Der kleine Materialbedarf an der Kontaktfläche ist damit nur ein Teil der Rechnung. Farb- beziehungsweise Materialwechsel und Reinigungsturm gehören ebenfalls dazu. Genau diese Unterscheidung erklärt auch der verlinkte Artikel zum Farbwechsel-Abfall.
+Für die kleine Kontaktschicht ist das einiges an zusätzlichem Aufwand. Der Großteil des geschätzten Abfalls entfiel hier auf den Reinigungsturm. Das PETG an der Kontaktfläche allein sagt also wenig über den gesamten Verbrauch aus.
 
 ## Was daraus für den nächsten Versuch folgt
 
-Das Fazit des Nutzers bezieht sich auf flache Auflageflächen dieses Tests. Andere Geometrien, Materialien und Profile sind damit nicht automatisch geprüft.
+Bei meinem Test habe ich eine glatte Unterseite bekommen, musste dafür aber PETG-Reste entfernen und zusätzliche Druckzeit in Kauf nehmen. Ob sich das für dein Teil lohnt, hängt davon ab, wie wichtig dir die Unterseite ist.
 
-Wer einen vergleichbaren Versuch macht, sollte das Ergebnis nach dem Entfernen der Stütze beurteilen: Wie sieht die Unterseite aus? Was bleibt hängen? Und ist der zusätzliche Aufwand für dieses Teil sinnvoll?
-
-Eine Anleitung zum Abschalten oder Verkleinern des Reinigungsturms lässt sich aus diesem Versuch nicht ableiten. Dafür ist ein gesonderter, noch nicht abgeschlossener Test vorgesehen.
+Den Reinigungsturm schaue ich mir gesondert an. Eine am Drucker geprüfte Einstellung zum Verkleinern des Turms gehört noch nicht zu diesem Versuch.

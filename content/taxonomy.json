@@ -1,5 +1,5 @@
 [
-  { "id": "mehrfarbdruck-ams", "title": "Mehrfarbdruck & AMS", "description": "Farbwechsel, Materialverbrauch und die Frage, was am Ende im Teil landet." },
-  { "id": "projekte", "title": "Projekte zum Nachmachen", "description": "Vom eigenen Bild zur Lampe. Ein konkretes Projekt, Schritt für Schritt." },
-  { "id": "stuetzen", "title": "Stützen & Oberflächen", "description": "Was den Druck trägt – und was nach dem Entfernen davon übrig bleibt." }
+  { "id": "mehrfarbdruck-ams", "title": "Mehrfarbdruck & AMS", "description": "Farbwechsel, Spülmengen und Materialverbrauch." },
+  { "id": "projekte", "title": "Projekte", "description": "Gedruckte Teile, Zusammenbau und Modellquellen." },
+  { "id": "stuetzen", "title": "Stützen & Oberflächen", "description": "Kontaktschichten, das Entfernen von Stützen und die Unterseite des Druckteils." }
 ]

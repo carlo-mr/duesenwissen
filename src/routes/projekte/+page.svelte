@@ -4,4 +4,4 @@
   let { data } = $props();
 </script>
 <Meta title="Projekte zum Nachmachen" description="Konkrete 3D-Druck-Projekte von Düsenwissen: vom Bild zur Lampe, mit Videoanleitung und Original-Modellquellen." path="/projekte/" preview={data.preview} />
-<section class="shell section-space"><p class="eyebrow">Vom Einfall zum Druckteil</p><h1 class="page-title">Etwas selber<br /><span>möglich machen.</span></h1><p class="page-intro">Ein konkretes Projekt, verständlich erklärt. Hier beginnt der Weg zum Nachmachen – im Video siehst du die einzelnen Schritte.</p><div class="article-grid two">{#each data.articles as article}<ArticleCard {article} label="Projekt" />{/each}</div></section>
+<section class="shell section-space archive-page"><h1 class="page-title">Projekte</h1><p class="page-intro">Was ich gedruckt habe, wie die Teile zusammenkommen und wo du die Modelle findest.</p><div class="article-list">{#each data.articles as article}<ArticleCard {article} label="Projekt" />{/each}</div></section>

@@ -2,9 +2,9 @@
 id: lithophane-lampe
 slug: lithophane-lampe-drucken
 kind: projekte
-title: "Dein Bild wird zur Lampe. Mit einer Lithophane."
-description: "Vom Foto zur leuchtenden Bildplatte: Der Einstieg ins Lithophane-Projekt von Düsenwissen mit Modellquellen und Videoanleitung."
-answer: "Eine Lithophane macht ein Bild durch unterschiedlich dicke Kunststoffbereiche sichtbar. Mit Licht dahinter wird aus der gedruckten Platte ein leuchtendes Motiv."
+title: "Eine Lithophane-Lampe aus dem 3D-Drucker"
+description: "Wie ein Foto als gedruckte Bildplatte in eine Lampe kommt. Mit der Videoanleitung zur modularen Laterne und den Links zu den Modellen."
+answer: "Ohne Licht sieht man auf der weißen Bildplatte nur ein schwaches Motiv. Leuchtet die Lampe von hinten durch, wird daraus ein Bild. Im Video zeige ich, wie ich die Platten und die Laterne dafür vorbereite."
 category: projekte
 tags: [lithophane, pla, projekte]
 videoIds: [I-037]
@@ -12,7 +12,7 @@ related: []
 state: draft
 image: /media/lithophane.jpg
 imageAlt: "Dieselbe Lithophane-Lampe mit Löwenmotiv links ohne und rechts mit eingeschaltetem Licht"
-imageCaption: "Dasselbe Motiv, einmal ohne und einmal mit Licht. Vorschaubild der Düsenwissen-Videoanleitung."
+imageCaption: "Meine Laterne mit und ohne Licht. Das Motiv steckt in der Dicke der gedruckten Bildplatte."
 readingMinutes: 3
 context:
   - label: Projekt
@@ -34,26 +34,24 @@ sources:
 
 Bei einer Lithophane steckt das Motiv in der Dicke des gedruckten Materials. Dünnere Bereiche lassen mehr Licht durch, dickere Bereiche wirken dunkler. Von hinten beleuchtet entsteht so ein Bild aus hellen und dunklen Flächen.
 
-Die Düsenwissen-Videoanleitung zeigt das als vollständiges Lampenprojekt: ein Bild vorbereiten, eine Bildplatte erzeugen, die Lampenteile drucken und alles zusammensetzen.
+Ich habe die Bildplatten in eine modulare Laterne eingesetzt. Im Video geht es vom Foto über die Druckvorbereitung bis zum Zusammenbau.
 
 ## Die Teile dieses Projekts
 
-Die Lampe basiert auf **The Modular Lantern – Mk3** von **Trusted Developments**. Dazu kommt das **Bambu Lab Lamp Kit 001**. Für den Verschluss wird im Projekt auch der **MagFit Clip** desselben Designers gezeigt.
+Für die Lampe verwende ich **The Modular Lantern – Mk3** von **Trusted Developments** und das **Bambu Lab Lamp Kit 001**. Den Verschluss zeige ich mit dem **MagFit Clip** vom selben Designer.
 
-Die Modellseiten sind bei den Quellen verlinkt. Lade die Dateien direkt dort und beachte die Angaben des Designers sowie die Betriebs- und Wärmehinweise des Lampenherstellers. Diese Website stellt die fremden Modelldateien nicht zum Download bereit.
+Die Dateien bekommst du direkt auf den unten verlinkten Modellseiten. Beachte beim Zusammenbau auch die Betriebs- und Wärmehinweise zum Lamp Kit.
 
 ## Vom Foto zur gedruckten Bildplatte
 
-Im Video entsteht die Bildplatte mit dem MakerLab-Werkzeug. Danach wird sie für die Lampe vorbereitet und gedruckt. Für den Nachbau ist besonders das Zusammenspiel aus Bildplatte und gewähltem Lampenmodell wichtig.
+Die Bildplatte erstelle ich im MakerLab-Werkzeug und bereite sie anschließend für den Druck vor. Dabei muss sie in den Rahmen der Laterne passen. Das Bildformat allein sagt noch nichts darüber aus, ob die gedruckte Platte später hineinpasst.
 
-Übernimm Maße und Materialvorgaben deshalb aus dem konkreten Modell und der gezeigten Anleitung. Ein beliebiges Bildformat ist nicht automatisch das passende Einbaumaß für jede Laterne.
+Nimm deshalb die Maße des gewählten Lampenmodells als Ausgangspunkt. Im Video siehst du, wie ich die Platte für diese Laterne vorbereite.
 
 ## Die Anleitung ansehen
 
-Das Video führt durch die Bildvorbereitung, den Druck der Bildplatten, die Vorbereitung der Lampe und den Zusammenbau. Die Bilder machen dabei deutlich, wie sich das Motiv mit und ohne Licht verändert.
-
-Der Artikel ist ein Einstieg in dieses Projekt. Konkrete Druckparameter und aktuelle Materialpreise werden hier bewusst nicht aus historischen Entwurfsständen übernommen. Die Anleitung und die Originalmodelle sind der Ausgangspunkt für deinen eigenen Nachbau.
+Im Video kannst du die Arbeitsschritte mitverfolgen: das Bild vorbereiten, die Platte drucken, die Lampenteile vorbereiten und alles zusammensetzen. Vor allem der Unterschied mit und ohne Licht lässt sich dort gut zeigen.
 
 ## Die Originalmodelle finden
 
-Die Laterne und der MagFit-Verschluss stammen von Trusted Developments. Über die Modellseiten bei den Quellen findest du die Originaldateien und die Hinweise des Designers.
+Beide Modelle sind unten verlinkt. Dort findest du auch die Hinweise des Designers zu den Teilen und ihrer Verwendung.

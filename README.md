@@ -31,7 +31,9 @@ npm run preview
 - `content/taxonomy.json`: Kategorien. Tags sind keine zusätzlichen indexierbaren Archive.
 - `static/media/`: ausschließlich gesichtete Webableitungen; Originale bleiben in der Produktion.
 - `editorial/agent.md`: direkt in Codex lesbare Website-Rolle.
+- `editorial/stil.md`: Schreibregeln und konkrete Vorher-/Nachher-Beispiele aus dem ersten Website-Entwurf; die Produktionsregeln zur Nutzerstimme bleiben die Referenz.
 - `editorial/reviews/pilot.md`: Belege und offene Freigabepunkte.
+- `editorial/reviews/stil-und-layout.md`: überarbeitete Gestaltungsrichtung und sprachliche Prüfung der drei Piloten.
 
 ```sh
 npm run intake -- I-029

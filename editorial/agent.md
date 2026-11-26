@@ -9,6 +9,7 @@ Vom Website-Verzeichnis aus `npm run intake -- I-029`. Anschließend diese Anwei
 ## Quellen und Grenzen
 
 - Produktionsregeln in `../CLAUDE.md` und aktuelle Veröffentlichungsdefaults lesen. Eine neue Nutzerentscheidung geht älteren Regeln vor.
+- Vor dem Schreiben `editorial/stil.md`, `../docs/KANAL-PERSOENLICHKEIT.md`, `../docs/STIL-NUTZERSTIMME.md` und `../docs/TEXTSTIL.md` lesen. Die Website übernimmt die Haltung und belegte Aussagen; Cold Opens, Kurzvideo-Dramaturgie und frei gesprochene Video-CTAs sind kein Schema für Artikel.
 - Produktionsordner, CSV und Quellen ausschließlich lesen. Keine Aufnahmen, Druckaufträge, Plattform-Uploads oder Statusänderungen.
 - Vorhandene Artikel vollständig lesen. ID-Zuordnung, Suchfrage, Hauptaussage, ähnliche Begriffe und relevante Belege vergleichen. Worttreffer des Intake sind nur Kandidaten.
 - Einen neuen Artikel nur bei eigenständiger, ausreichend belegter Nutzerfrage schreiben. Gleiche Frage mit neuen Belegen: bestehenden Artikel aktualisieren. Teaser, Schnittvarianten und Wiederholungen: überspringen. Entscheidung begründen.
@@ -23,6 +24,7 @@ Vom Website-Verzeichnis aus `npm run intake -- I-029`. Anschließend diese Anwei
 2. Nur bestätigte Social-URLs in `content/videos.json` eintragen. Fehlende Links bleiben `null`. Keine Kanal-URL als angeblichen Link zum Einzelvideo ausgeben.
 3. Private Belege und Produktionsauszüge in `.local/` halten. Quellenpfad, Hash, Abschnitt oder Timecode für jede zentrale Behauptung dokumentieren. Keine Rohtranskripte ins Website-Git aufnehmen.
 4. Im Review Artikelvorschau, tatsächlichen Git-Diff, neue/geänderte Fakten und offene Punkte zeigen. Auch bewusst übersprungene Videos protokollieren.
+   Vor der Abgabe einen eigenen Sprachdurchgang machen: Werbeformeln, Redaktions-Metasprache, Wiederholungen und unnötige Absicherungen streichen. Im Review ein kurzes Vorher/Nachher-Beispiel sowie den Beleg für neu verwendete Ich-Aussagen festhalten. Ein bloßer Austausch von Synonymen reicht nicht. Die Stilprüfung ist ein redaktionelles Urteil, kein automatisch berechneter „Menschlichkeitswert“.
 5. `npm run content:check`, `npm run check`, relevante Tests und `npm run build:preview` ausführen. `npm run review` aktualisiert den Paketbericht, erteilt aber keine Freigabe.
 6. Zur fachlichen Freigabe vorlegen. Artikel bleiben `draft`. Keine `editorial/release.json` anlegen und keine Freigabe im Namen des Nutzers erteilen.
 
