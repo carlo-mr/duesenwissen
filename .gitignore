@@ -1,0 +1,11 @@
+node_modules/
+.svelte-kit/
+.preview/
+.local/
+.sites-runtime/
+build/
+.DS_Store
+.env
+.env.*
+!.env.example
+editorial/release.json

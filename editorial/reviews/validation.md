@@ -1,0 +1,15 @@
+# Technische Prüfung – lokaler MVP
+
+Stand 26.11.2026. Keine fachliche Freigabe und kein Deployment.
+
+- Svelte-/TypeScript-Prüfung: keine Fehler oder Warnungen.
+- Acht Tests bestanden: gültige Quellenreferenzen, Entfernung unsicherer HTML-/Tracking-Inhalte, stabile Anker, doppelte URLs, ungültige Querverweise, ausschließlich YAML-Frontmatter, Freigabesperre und Entwertung alter Paketfreigaben.
+- Vollständiger statischer Vorschau-Build nach `.preview/site/` erfolgreich.
+- 13 erzeugte HTML-Seiten auf interne Links, Anker, lokale Ressourcen, gültiges JSON-LD, `noindex` und Ausschluss privater Ordner geprüft.
+- Startseite im Browser bei 360 und 1280 Pixel Breite angesehen; bei 360 Pixel kein horizontaler Seitenüberlauf. Artikelansicht und Inhaltsanker ebenfalls geprüft.
+- Bilder aus vorhandenen eigenen Aufnahmen gesichtet. Das PETG-Bild zeigt Teil B vor dem Entfernen der Stütze und wird entsprechend beschrieben.
+- Wiederholtes Intake unveränderter Quellen erzeugt keine neuen Artikel und schreibt den privaten Bericht nicht neu. Teaser als `skip`, Short 80 als noch blockierter Updatekandidat erfasst.
+- `npm run build` scheitert erwartungsgemäß ohne Artikel-/Paketfreigabe und gültige Rechtstexte.
+- Keine Klickmessung, keine Tracking-Anfragen, kein Remote-Repository, keine DNS-Änderung und kein Upload.
+
+Nicht nachgewiesen: fachliche Endabnahme, umfassende Barrierefreiheitsprüfung mit Screenreader, reale Core-Web-Vitals, Live-Suchmaschinenindexierung, produktives GitHub-Pages-Deployment und abgeschlossene Webbildrechte. Diese Punkte werden durch den lokalen technischen Test nicht ersetzt.

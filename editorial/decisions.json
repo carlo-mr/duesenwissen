@@ -1,0 +1,10 @@
+[
+  {
+    "sourceId": "I-075", "action": "skip", "articleId": "lithophane-lampe",
+    "reason": "Der Lampe-leuchtet-Teaser ergänzt die bestehende Projektfrage, trägt aber keine eigene Artikelidee."
+  },
+  {
+    "sourceId": "I-132", "action": "update", "articleId": "farbwechsel-abfall",
+    "reason": "Als Ergänzung zum Farbwechsel-Abfall prüfen, sobald die Produktion abgeschlossen ist. Noch keine Ergebnisse übernehmen."
+  }
+]

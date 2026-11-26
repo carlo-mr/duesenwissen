@@ -1,0 +1,16 @@
+[
+  {
+    "id": "I-029", "title": "12 Otter, gleicher Müll: der Trick beim Mehrfarbdruck",
+    "url": "https://www.youtube.com/watch?v=SxyMdAusQ0M", "format": "Short",
+    "publishedAt": "2026-11-25", "publicConfirmed": true
+  },
+  {
+    "id": "I-037", "title": "Foto-Lampe aus dem 3D-Drucker: Lithophane für Einsteiger",
+    "url": "https://www.youtube.com/watch?v=Vy6lRuEF_Q8", "format": "Anleitung",
+    "publishedAt": "2026-10-23", "publicConfirmed": true
+  },
+  {
+    "id": "I-120", "title": "PETG-Reste als Kontaktschicht unter PLA",
+    "url": null, "format": "Praxistest", "publishedAt": null, "publicConfirmed": false
+  }
+]
