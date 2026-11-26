@@ -13,6 +13,8 @@ npm run dev
 
 Die ausgegebene lokale Adresse öffnen. Die Vorschau zeigt die drei Artikelentwürfe. Navigation, Artikel und Social-Links funktionieren ohne clientseitiges JavaScript. Lokale Bilder; keine externen Schriften, Embeds oder Tracking-Anfragen.
 
+Die Darstellung folgt zunächst der Systemeinstellung. Im Kopfbereich lassen sich „Automatisch“, „Hell“ und „Dunkel“ wählen. Ein kleines lokales Skript speichert ausschließlich diese Auswahl im Browser und setzt sie vor der ersten Darstellung um. Ohne JavaScript bleibt die automatische Anpassung per CSS erhalten; der manuelle Schalter wird ausgeblendet. Auch die statische Fehlerseite verwendet das gewählte Farbschema.
+
 ```sh
 npm run check
 npm run content:check

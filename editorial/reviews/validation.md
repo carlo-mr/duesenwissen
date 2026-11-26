@@ -7,6 +7,7 @@ Stand 26.11.2026, nach der Sprach- und Layoutüberarbeitung. Keine fachliche Fre
 - Vollständiger statischer Vorschau-Build nach `.preview/site/` erfolgreich.
 - 13 erzeugte HTML-Seiten auf interne Links, Anker, lokale Ressourcen, gültiges JSON-LD, `noindex` und Ausschluss privater Ordner geprüft.
 - Überarbeitete Startseite im Browser bei 360 und 1280 Pixel Breite angesehen; bei 360 Pixel kein horizontaler Seitenüberlauf. Otter-Tabelle mit 14 Pixel Schriftgröße innerhalb der 320 Pixel Lesefläche; Inhaltsanker tatsächlich angeklickt. PETG-Artikel am Desktop geprüft. Screenshots unter `.local/reviews/` gesichert.
+- Dark Mode ergänzt: Auswahl Automatisch/Hell/Dunkel im Kopfbereich. Helle und dunkle Auswahl nach Neuladen erhalten; dunkle Auswahl bei Navigation vom Impressum zur Startseite und zum Artikel erhalten. Automatik stimmt mit der ausgelesenen Systemeinstellung überein. Startseite bei 360 und 1280 Pixeln, mobile Tabelle und statische Fehlerseite im dunklen Schema geprüft. Ohne clientseitiges Framework; Einstellung ausschließlich im lokalen Browserspeicher. Speicherung kann gesperrt sein, ohne die Darstellung zu unterbrechen.
 - Bilder aus vorhandenen eigenen Aufnahmen gesichtet. Das PETG-Bild zeigt Teil B vor dem Entfernen der Stütze und wird entsprechend beschrieben.
 - Wiederholtes Intake unveränderter Quellen erzeugt keine neuen Artikel und schreibt den privaten Bericht nicht neu. Teaser als `skip`, Short 80 als noch blockierter Updatekandidat erfasst.
 - `npm run build` scheitert erwartungsgemäß ohne Artikel-/Paketfreigabe und gültige Rechtstexte.

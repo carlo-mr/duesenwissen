@@ -14,7 +14,17 @@
       <span>Düsenwissen</span>
     </a>
     <p class="masthead-description">3D-Druck und Bambu Studio</p>
-    <div class="channel-links"><a href={data.site.youtube}>YouTube</a><a href={data.site.instagram}>Instagram</a></div>
+    <div class="masthead-tools">
+      <div class="channel-links"><a href={data.site.youtube}>YouTube</a><a href={data.site.instagram}>Instagram</a></div>
+      <div class="theme-picker" data-theme-picker hidden>
+        <label class="visually-hidden" for="theme-select">Darstellung</label>
+        <select id="theme-select" data-theme-select>
+          <option value="system">Automatisch</option>
+          <option value="light">Hell</option>
+          <option value="dark">Dunkel</option>
+        </select>
+      </div>
+    </div>
   </div>
   <div class="shell header-navigation">
     <nav aria-label="Hauptnavigation">
