@@ -1,0 +1,71 @@
+name: Website veröffentlichen
+
+on:
+  workflow_dispatch:
+    inputs:
+      package_hash:
+        description: 'Paket-Hash aus npm run review (64 Zeichen)'
+        type: string
+        required: true
+      content_reviewed:
+        description: 'Die Artikel aus content/release-candidate.json sind fachlich geprüft und freigegeben.'
+        type: boolean
+        required: true
+        default: false
+      legal_reviewed:
+        description: 'Impressum, Datenschutz und Affiliate-Angaben sind geprüft und freigegeben.'
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run check
+      - run: npm run content:check
+      - run: npm test
+      - name: Manuelle Freigabe prüfen
+        env:
+          APPROVED_PACKAGE_HASH: ${{ inputs.package_hash }}
+          CONTENT_REVIEWED: ${{ inputs.content_reviewed }}
+          LEGAL_REVIEWED: ${{ inputs.legal_reviewed }}
+        run: node --import tsx scripts/approve-dispatch.ts
+      - run: npm run build
+      - run: npm run verify:release
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: build
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v5
+      - name: Auf GitHub Pages veröffentlichen
+        id: deployment
+        uses: actions/deploy-pages@v4

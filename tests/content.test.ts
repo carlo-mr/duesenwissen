@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import { loadContent, renderMarkdown, packageHash, releaseErrors } from '../src/lib/server/content.ts';
+import { loadContent, renderMarkdown, readLegalContent, packageHash, releaseErrors, candidateErrors, candidateArticleIds } from '../src/lib/server/content.ts';
 
 function fixture() {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'duesenwissen-content-'));
@@ -11,12 +11,11 @@ function fixture() {
   return { root, cleanup: () => fs.rmSync(root, { recursive: true, force: true }) };
 }
 
-test('all pilots are drafts and refer to real production identities', () => {
+test('pilot articles keep stable production identities', () => {
   const data = loadContent();
-  assert.equal(data.articles.length, 3);
-  assert.ok(data.articles.every((a) => a.state === 'draft'));
+  assert.ok(data.articles.length >= 3);
   assert.equal(data.articles.find((a) => a.id === 'petg-kontaktschicht')!.videoIds[0], 'I-120');
-  assert.equal(data.videos.find((v) => v.id === 'I-120')!.url, null);
+  assert.equal(data.videos.find((v) => v.id === 'I-120')!.url, 'https://www.youtube.com/watch?v=uNBXTJQTe3s');
 });
 
 test('HTML and external image injection are stripped from Markdown', () => {
@@ -28,6 +27,25 @@ test('HTML and external image injection are stripped from Markdown', () => {
 test('headings get readable stable anchors and duplicate anchors are rejected', () => {
   assert.equal(renderMarkdown('## Warum der Abfall sinkt').headings[0].id, 'warum-der-abfall-sinkt');
   assert.throws(() => renderMarkdown('## Gleich\n\n## Gleich'), /Doppelte/);
+});
+
+test('legal drafts are visible only in preview until approved, with working email links', () => {
+  const { root, cleanup } = fixture();
+  try {
+    fs.mkdirSync(path.join(root, 'content/legal'), { recursive: true });
+    fs.writeFileSync(path.join(root, 'content/legal/impressum.md'), '## Kontakt\n\n[Kontakt](mailto:kontakt@example.org)');
+    const preview = readLegalContent('impressum', { preview: true, legalReady: false }, root);
+    assert.equal(preview.draft, true);
+    assert.equal(preview.ready, false);
+    assert.ok(preview.html.includes('href="mailto:kontakt@example.org"'));
+    assert.deepEqual(readLegalContent('impressum', { preview: false, legalReady: false }, root), { ready: false, draft: false, html: '' });
+    const approved = readLegalContent('impressum', { preview: false, legalReady: true }, root);
+    assert.equal(approved.ready, true);
+    assert.equal(approved.draft, false);
+    assert.ok(approved.html.includes('mailto:kontakt@example.org'));
+    fs.rmSync(path.join(root, 'content/legal/datenschutz.md'), { force: true });
+    assert.deepEqual(readLegalContent('datenschutz', { preview: true, legalReady: true }, root), { ready: false, draft: false, html: '' });
+  } finally { cleanup(); }
 });
 
 test('duplicate URLs and unknown cross-links fail validation', () => {
@@ -52,10 +70,14 @@ test('frontmatter cannot switch to an executable language', () => {
 });
 
 test('release is blocked without human approval and legal content', () => {
-  const errors = releaseErrors();
-  assert.ok(errors.some((e) => e.includes('kein Artikel')));
-  assert.ok(errors.some((e) => e.includes('Paketfreigabe fehlt')));
-  assert.ok(errors.some((e) => e.includes('Rechtstext fehlt')));
+  const { root, cleanup } = fixture();
+  try {
+    fs.rmSync(path.join(root, 'content/legal'), { recursive: true, force: true });
+    const errors = releaseErrors(root);
+    assert.ok(errors.some((e) => e.includes('kein Artikel')));
+    assert.ok(errors.some((e) => e.includes('Paketfreigabe fehlt')));
+    assert.ok(errors.some((e) => e.includes('Rechtstext fehlt')));
+  } finally { cleanup(); }
 });
 
 test('an old approval cannot release a changed package', () => {
@@ -75,8 +97,29 @@ test('approved articles cannot link to drafts or claim an unpublished video', ()
   try {
     const file = path.join(root, 'content/articles/petg-kontaktschicht.md');
     fs.writeFileSync(file, fs.readFileSync(file, 'utf8').replace('state: draft', 'state: approved'));
+    const videos = JSON.parse(fs.readFileSync(path.join(root, 'content/videos.json'), 'utf8'));
+    Object.assign(videos.find((v: { id: string }) => v.id === 'I-120'), { url: null, publishedAt: null, publicConfirmed: false });
+    fs.writeFileSync(path.join(root, 'content/videos.json'), JSON.stringify(videos));
     const errors = releaseErrors(root);
     assert.ok(errors.some((e) => e.includes('nicht freigegebenen Artikel')));
     assert.ok(errors.some((e) => e.includes('Kein bestätigtes öffentliches Video')));
+  } finally { cleanup(); }
+});
+
+test('manual package approval releases only the reviewed article selection', () => {
+  const { root, cleanup } = fixture();
+  try {
+    assert.deepEqual(candidateErrors(root), []);
+    fs.mkdirSync(path.join(root, 'editorial'));
+    const approval = { packageHash: packageHash(root), approvedBy: 'TEST FIXTURE', approvedAt: '2026-12-06', publicationRequested: true, legalReviewed: true, approvedArticleIds: candidateArticleIds(root) };
+    fs.writeFileSync(path.join(root, 'editorial/release.json'), JSON.stringify(approval));
+    assert.deepEqual(releaseErrors(root), []);
+    approval.legalReviewed = false;
+    fs.writeFileSync(path.join(root, 'editorial/release.json'), JSON.stringify(approval));
+    assert.ok(releaseErrors(root).some((e) => e.includes('Rechtstexte') || e.includes('Datenschutz')));
+    approval.legalReviewed = true;
+    approval.approvedArticleIds.push('filament-refill');
+    fs.writeFileSync(path.join(root, 'editorial/release.json'), JSON.stringify(approval));
+    assert.ok(releaseErrors(root).some((e) => e.includes('Kein bestätigtes öffentliches Video')));
   } finally { cleanup(); }
 });

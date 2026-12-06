@@ -29,6 +29,58 @@
       "sha256": "d43773987564b0649a52bfbf7744dd3898fe191a1265fc6768370728b3e11518"
     }
   ],
+  "I-094": [
+    {
+      "name": "sprechertext.txt",
+      "sha256": "3bdd7089a9b0c029c44aed29d7681329035a4120b954ecffa0992f3868777620"
+    },
+    {
+      "name": "storyboard.md",
+      "sha256": "b05942b7f2bb36b1bc8f6b1f183472904244159b8502e23f9fb618ecb8c67e12"
+    },
+    {
+      "name": "pruefung.md",
+      "sha256": "6577ba40158f88468f41ff094ae01f4558fda3562396ff21e54edfe86e6c0118"
+    },
+    {
+      "name": "veroeffentlichung.md",
+      "sha256": "aecfea7f789808f481ef33cb32f52ab18db0892133afb682e420cd8cbecd2c78"
+    },
+    {
+      "name": "links.md",
+      "sha256": "26040e98183591a1ecb6b17ac9c613e275738eda2e58054c1b4100a538e0ec9d"
+    },
+    {
+      "name": "ausdruck-info.md",
+      "sha256": "d43773987564b0649a52bfbf7744dd3898fe191a1265fc6768370728b3e11518"
+    }
+  ],
+  "I-114": [
+    {
+      "name": "sprechertext.txt",
+      "sha256": "59db40751dcc796426dc90fe37b4024cc568fb3a2f826fa0ad35a5f7f16cc755"
+    },
+    {
+      "name": "storyboard.md",
+      "sha256": "6044b047ddbbb09091b37b85415c2607eefe99c5cad4805dae824701d090b122"
+    },
+    {
+      "name": "pruefung.md",
+      "sha256": "27dc8f5800da61a47b11cd5fa295ddb03472614a60e427b21e63e935dcdc1d9a"
+    },
+    {
+      "name": "veroeffentlichung.md",
+      "sha256": "364b166749245803f17ede2204720dfdcf05cae18a438f66e4dc3cd7ea0e076c"
+    },
+    {
+      "name": "links.md",
+      "sha256": "c68e436a6491a6be3d407e6abcb6d614c9de9bdd235fe92f26aca73e92500b1f"
+    },
+    {
+      "name": "ausdruck-info.md",
+      "sha256": "d43773987564b0649a52bfbf7744dd3898fe191a1265fc6768370728b3e11518"
+    }
+  ],
   "I-120": [
     {
       "name": "sprechertext.txt",
@@ -36,19 +88,19 @@
     },
     {
       "name": "storyboard.md",
-      "sha256": "143213d8e1d8398198cc581749e963687ae9d57cb406a03c2909b4c9ffa845b1"
+      "sha256": "cafe6be9069e4d4dc09426bab98669ed5863fd4e6069550a06352cd020c40d20"
     },
     {
       "name": "pruefung.md",
-      "sha256": "1bba176a23eb8053364c7194a2b30f8748100dac15713bcfddc607d4be554c61"
+      "sha256": "addde69a4dc95e3c22b8f5c55f9fcb9850eeedcac8c461a97a706243e9115c8e"
     },
     {
       "name": "veroeffentlichung.md",
-      "sha256": "f102070ce9d2394697c86e48f7600fba97f765f086d8b467c86ded92cf89df3c"
+      "sha256": "9511de9589cb889255fba44cea41dc4f94d8018fb99e4909f6eb4040b47c4be0"
     },
     {
       "name": "links.md",
-      "sha256": "6975c7a0e63dd3728bb2dfd55431ebfc1c9aac9b4756f99d7ba63f9305e5649a"
+      "sha256": "49036c51fc18c44fa85b8528ae4f30d2dbeae063e016a2d9f69b576f76b3e6d4"
     },
     {
       "name": "ausdruck-info.md",
@@ -79,6 +131,32 @@
     {
       "name": "lizenz-belege.md",
       "sha256": "7ace09faac9d22bbffef5004a4d7f828dac2d5ed1197124ead9288482c6ee296"
+    },
+    {
+      "name": "ausdruck-info.md",
+      "sha256": "d43773987564b0649a52bfbf7744dd3898fe191a1265fc6768370728b3e11518"
+    }
+  ],
+  "I-140": [
+    {
+      "name": "sprechertext.txt",
+      "sha256": "ede6a257bfcf7868466ffc11b32c147d8753d1aade2bcfd1823ee2fa569f099c"
+    },
+    {
+      "name": "storyboard.md",
+      "sha256": "632f13dcc9da8280b11bd39a7053e36833c9dc0b592151911a0d765892198dc2"
+    },
+    {
+      "name": "pruefung.md",
+      "sha256": "8fdf5773f6a1199377fa52889cc6bf316306e7939642d472635aadc9d4402bfc"
+    },
+    {
+      "name": "veroeffentlichung.md",
+      "sha256": "f3f64136e80f6a866e925fa33c31a3588fa6257a824dd68226a110559f47cc75"
+    },
+    {
+      "name": "links.md",
+      "sha256": "72cbdaeade9b4953d0067d7098a951c14316aed5d591cf20165423503a4d4ea6"
     },
     {
       "name": "ausdruck-info.md",

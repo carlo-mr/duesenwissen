@@ -30,7 +30,7 @@
     <nav aria-label="Hauptnavigation">
       <a href="/">Start</a>
       <a href="/wissen/">Wissen</a>
-      <a href="/projekte/">Projekte</a>
+      {#if data.hasProjects}<a href="/projekte/">Projekte</a>{/if}
       <a href="/ueber/">Über Düsenwissen</a>
     </nav>
   </div>
@@ -39,5 +39,6 @@
 <footer class="site-footer shell">
   <div><a class="footer-brand" href="/">Düsenwissen</a><p>Die Videos findest du auf YouTube, kurze Einblicke auf Instagram.</p></div>
   <nav aria-label="Fußnavigation"><a href={data.site.youtube}>YouTube</a><a href={data.site.instagram}>Instagram</a><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a></nav>
+  {#if data.site.amazonAffiliate}<p class="affiliate-note"><a href={data.site.amazonAffiliate} rel="sponsored nofollow">Meine Amazon-Liste (Werbung)</a><br />Als Amazon-Partner verdiene ich an qualifizierten Verkäufen.</p>{/if}
   <p class="copyright">© 2026 Düsenwissen</p>
 </footer>

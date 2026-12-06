@@ -8,8 +8,9 @@ answer: "Meine PETG-Spule war fast leer. Für diesen Versuch habe ich das PETG n
 category: stuetzen
 tags: [pla, petg, stuetzen, p2s]
 videoIds: [I-120]
-related: [farbwechsel-abfall]
+related: [reinigungsturm-duenne-schichten, ams-spule-leer]
 state: draft
+publishedAt: "2026-12-06"
 image: /media/pla-petg.webp
 imageAlt: "Teil B des Stützversuchs auf der Druckplatte, mit sichtbarer Stützstruktur unter dem oberen Teil"
 imageCaption: "Teil B noch auf der Druckplatte, bevor ich die Stütze entfernt habe."
@@ -22,8 +23,8 @@ context:
   - label: Stand
     value: Erster Versuch
 sources:
-  - title: "Düsenwissen auf YouTube"
-    url: https://www.youtube.com/@D%C3%BCsenwissen
+  - title: "Düsenwissen: PETG-Reste als Stütze unter PLA"
+    url: https://www.youtube.com/watch?v=uNBXTJQTe3s
 ---
 
 ## Eine Restspule mit einer neuen Aufgabe

@@ -1,6 +1,7 @@
 node_modules/
 .svelte-kit/
 .preview/
+.candidate/
 .local/
 .sites-runtime/
 build/

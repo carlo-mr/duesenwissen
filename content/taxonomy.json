@@ -1,5 +1,22 @@
 [
-  { "id": "mehrfarbdruck-ams", "title": "Mehrfarbdruck & AMS", "description": "Farbwechsel, Spülmengen und Materialverbrauch." },
-  { "id": "projekte", "title": "Projekte", "description": "Gedruckte Teile, Zusammenbau und Modellquellen." },
-  { "id": "stuetzen", "title": "Stützen & Oberflächen", "description": "Kontaktschichten, das Entfernen von Stützen und die Unterseite des Druckteils." }
+  {
+    "id": "mehrfarbdruck-ams",
+    "title": "Mehrfarbdruck & AMS",
+    "description": "Farbwechsel, Spülmengen und Materialverbrauch."
+  },
+  {
+    "id": "projekte",
+    "title": "Projekte",
+    "description": "Gedruckte Teile, Zusammenbau und Modellquellen."
+  },
+  {
+    "id": "stuetzen",
+    "title": "Stützen & Oberflächen",
+    "description": "Kontaktschichten, das Entfernen von Stützen und die Unterseite des Druckteils."
+  },
+  {
+    "id": "filament",
+    "title": "Filament",
+    "description": "Restspulen, Refills und der Umgang mit Filament."
+  }
 ]
