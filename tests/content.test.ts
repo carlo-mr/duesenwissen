@@ -29,20 +29,22 @@ test('headings get readable stable anchors and duplicate anchors are rejected', 
   assert.throws(() => renderMarkdown('## Gleich\n\n## Gleich'), /Doppelte/);
 });
 
-test('legal drafts are visible only in preview until approved, with working email links', () => {
+test('legal drafts are visible only in preview until approved, with working contact links', () => {
   const { root, cleanup } = fixture();
   try {
     fs.mkdirSync(path.join(root, 'content/legal'), { recursive: true });
-    fs.writeFileSync(path.join(root, 'content/legal/impressum.md'), '## Kontakt\n\n[Kontakt](mailto:kontakt@example.org)');
+    fs.writeFileSync(path.join(root, 'content/legal/impressum.md'), '## Kontakt\n\n[Kontakt](mailto:kontakt@example.org)\n\n[Telefon](tel:+4969123456)');
     const preview = readLegalContent('impressum', { preview: true, legalReady: false }, root);
     assert.equal(preview.draft, true);
     assert.equal(preview.ready, false);
     assert.ok(preview.html.includes('href="mailto:kontakt@example.org"'));
+    assert.ok(preview.html.includes('href="tel:+4969123456"'));
     assert.deepEqual(readLegalContent('impressum', { preview: false, legalReady: false }, root), { ready: false, draft: false, html: '' });
     const approved = readLegalContent('impressum', { preview: false, legalReady: true }, root);
     assert.equal(approved.ready, true);
     assert.equal(approved.draft, false);
     assert.ok(approved.html.includes('mailto:kontakt@example.org'));
+    assert.ok(approved.html.includes('href="tel:+4969123456"'));
     fs.rmSync(path.join(root, 'content/legal/datenschutz.md'), { force: true });
     assert.deepEqual(readLegalContent('datenschutz', { preview: true, legalReady: true }, root), { ready: false, draft: false, html: '' });
   } finally { cleanup(); }

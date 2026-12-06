@@ -46,7 +46,7 @@ export function renderMarkdown(body: string) {
   const html = sanitizeHtml(marked.parse(body, { renderer, async: false }) as string, {
     allowedTags: ['h2','h3','h4','p','a','ul','ol','li','strong','em','blockquote','table','thead','tbody','tr','th','td','code','pre','hr','br'],
     allowedAttributes: { a: ['href','title'], h2: ['id'], h3: ['id'], h4: ['id'] },
-    allowedSchemes: ['https','mailto'], allowProtocolRelative: false
+    allowedSchemes: ['https','mailto','tel'], allowProtocolRelative: false
   });
   return { html, headings };
 }
