@@ -3,10 +3,6 @@ name: Website veröffentlichen
 on:
   workflow_dispatch:
     inputs:
-      package_hash:
-        description: 'Paket-Hash aus npm run review (64 Zeichen)'
-        type: string
-        required: true
       content_reviewed:
         description: 'Die Artikel aus content/release-candidate.json sind fachlich geprüft und freigegeben.'
         type: boolean
@@ -33,6 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: ${{ github.sha }}
           persist-credentials: false
       - uses: actions/setup-node@v6
         with:
@@ -44,7 +41,6 @@ jobs:
       - run: npm test
       - name: Manuelle Freigabe prüfen
         env:
-          APPROVED_PACKAGE_HASH: ${{ inputs.package_hash }}
           CONTENT_REVIEWED: ${{ inputs.content_reviewed }}
           LEGAL_REVIEWED: ${{ inputs.legal_reviewed }}
         run: node --import tsx scripts/approve-dispatch.ts

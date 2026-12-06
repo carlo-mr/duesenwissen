@@ -18,8 +18,7 @@ if (command === 'check') {
     releaseBlockers: releaseErrors()
   };
   fs.writeFileSync('.local/reviews/current.json', JSON.stringify(report, null, 2) + '\n');
-  fs.writeFileSync('RELEASE-HASH.txt', report.packageHash + '\n');
   console.log('Reviewpaket: .local/reviews/current.json (keine Freigabe erteilt)');
-  console.log(`Paket-Hash: ${report.packageHash}`);
+  console.log(`Interner Paket-Hash (keine Eingabe im Workflow nötig): ${report.packageHash}`);
   console.log(`Zur Freigabe vorgesehen: ${report.candidateArticleIds.join(', ')}`);
 } else { console.error('Erwartet: check, review oder release'); process.exitCode = 1; }

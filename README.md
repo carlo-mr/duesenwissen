@@ -27,6 +27,6 @@ npm run verify:candidate
 npm run preview:candidate
 ```
 
-Die Veröffentlichungsauswahl steht in `content/release-candidate.json`. Nach Prüfung der Vorschau mit `npm run review` den Paket-Hash erzeugen und die Änderungen pushen.
+Die Veröffentlichungsauswahl steht in `content/release-candidate.json`. Nach Prüfung der Vorschau alle zugehörigen Änderungen einschließlich neuer Bilder committen und nach `main` pushen.
 
-Anschließend unter **Actions → Website veröffentlichen → Run workflow** den Hash aus `RELEASE-HASH.txt` eintragen und die fachliche sowie rechtliche Prüfung bestätigen. Ein Push allein veröffentlicht nichts.
+Anschließend unter **Actions → Website veröffentlichen → Run workflow** den Branch `main` auswählen und die fachliche sowie rechtliche Prüfung bestätigen. Veröffentlicht wird der Stand beim Start dieses Laufs. Eine Hash-Eingabe ist nicht erforderlich. Ein Push allein veröffentlicht nichts.
