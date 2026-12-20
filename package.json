@@ -14,6 +14,8 @@
     "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
     "test": "node --import tsx --test tests/*.test.ts",
     "content:check": "node --import tsx scripts/content.ts check",
+    "check:all": "npm run check && npm run content:check && npm test && npm run build:candidate && npm run verify:candidate",
+    "pruefen": "npm run check:all && npm run preview:candidate -- --port 4174 --strictPort --open",
     "review": "node --import tsx scripts/content.ts review",
     "intake": "node --import tsx scripts/intake.ts",
     "build": "node --import tsx scripts/content.ts release && vite build",

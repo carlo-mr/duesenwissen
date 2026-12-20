@@ -19,13 +19,10 @@ Die lokale Vorschau zeigt auch Artikelentwürfe.
 ## Prüfen und veröffentlichen
 
 ```sh
-npm run check
-npm run content:check
-npm test
-npm run build:candidate
-npm run verify:candidate
-npm run preview:candidate
+npm run pruefen
 ```
+
+Der Befehl prüft Typen, Inhalte, Tests und den statischen Export. Bei Erfolg öffnet er die Veröffentlichungsvorschau im Browser. Dort Artikel, Rechtstexte und Darstellung prüfen; mit `Strg+C` den Vorschauserver beenden. Nur die technischen Prüfungen: `npm run check:all`. Sie laufen auch automatisch bei jedem Push nach `main` und bei Pull Requests auf GitHub.
 
 Die Veröffentlichungsauswahl steht in `content/release-candidate.json`. Nach Prüfung der Vorschau alle zugehörigen Änderungen einschließlich neuer Bilder committen und nach `main` pushen.
 
