@@ -41,10 +41,42 @@
   },
   {
     "id": "I-114",
-    "title": "Refill statt neue Spule",
-    "url": null,
+    "title": "Filament ohne Spule? So kommt das Refill auf die alte Spule",
+    "url": "https://www.youtube.com/watch?v=LfFOASkNak0",
     "format": "Anleitung",
-    "publishedAt": null,
-    "publicConfirmed": false
+    "publishedAt": "2026-12-06",
+    "publicConfirmed": true
+  },
+  {
+    "id": "I-141",
+    "title": "3D-Drucker verschenken: Was dazugehört und was nicht",
+    "url": "https://www.youtube.com/watch?v=iF9gYODKOsM",
+    "format": "Ratgeber",
+    "publishedAt": "2026-12-11",
+    "publicConfirmed": true
+  },
+  {
+    "id": "I-097",
+    "title": "Glitzer-Filament? Nein. Das macht die Platte!",
+    "url": "https://www.youtube.com/watch?v=D_hij3u-jIQ",
+    "format": "Praxistest",
+    "publishedAt": "2026-12-16",
+    "publicConfirmed": true
+  },
+  {
+    "id": "I-186",
+    "title": "Spule gebrochen? Warum ich zweimal umwickle",
+    "url": "https://www.youtube.com/watch?v=enN9eJugWJY",
+    "format": "Anleitung",
+    "publishedAt": "2026-12-18",
+    "publicConfirmed": true
+  },
+  {
+    "id": "I-190",
+    "title": "Skadis-Bretter stapeln: PETG als Trennschicht",
+    "url": "https://www.youtube.com/watch?v=ufEmzdalwW0",
+    "format": "Slicer-Anleitung",
+    "publishedAt": "2026-12-20",
+    "publicConfirmed": true
   }
 ]

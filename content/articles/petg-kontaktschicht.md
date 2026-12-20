@@ -8,7 +8,7 @@ answer: "Meine PETG-Spule war fast leer. Für diesen Versuch habe ich das PETG n
 category: stuetzen
 tags: [pla, petg, stuetzen, p2s]
 videoIds: [I-120]
-related: [reinigungsturm-duenne-schichten, ams-spule-leer]
+related: [reinigungsturm-duenne-schichten, skadis-stapel-petg-trennschicht, ams-spule-leer]
 state: draft
 publishedAt: "2026-12-06"
 image: /media/pla-petg.webp

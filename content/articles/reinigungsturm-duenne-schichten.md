@@ -11,6 +11,7 @@ videoIds: [I-140]
 related: [petg-kontaktschicht]
 state: draft
 publishedAt: "2026-12-06"
+updatedAt: "2026-12-20"
 image: /media/reinigungsturm.webp
 imageAlt: "Hoher orangefarbener Reinigungsturm mit schwarzer PETG-Schicht oben auf der Druckplatte"
 imageCaption: "Der echte Turm aus dem ursprünglichen PLA-PETG-Druck. Die verkleinerte Variante ist bisher nur im Slicer geprüft."
@@ -36,6 +37,8 @@ Das liegt daran, dass er in dieser Ausgangskonfiguration auch auf Schichten ohne
 ## Wo ich die Einstellung gefunden habe
 
 In der deutschen Oberfläche von Bambu Studio 02.09.01.70 liegt sie unter **Prozess → Sonstige → Reinigungsturm**. Der vollständige Name lautet **„Keine dünnen Schichten (experimentell)“**.
+
+Fehlt die Option in deiner Liste, schalte in den Einstellungen von Bambu Studio den Entwicklermodus ein: Reiter **Sonstige**, Haken bei **„Entwicklermodus“**. Ein Zuschauer hat die Einstellung erst danach gefunden.
 
 Mit dem Haken wird der Turm in meiner Vorschau nicht mehr auf den Schichten ohne Werkzeugwechsel mitgedruckt. Für den Wechsel fährt die Düse stattdessen zum niedrigeren Turm nach unten. In der Schrägansicht bleibt bei diesem Projekt nur ein flaches Pad stehen.
 

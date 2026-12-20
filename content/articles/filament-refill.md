@@ -8,8 +8,9 @@ answer: "Mein Refill kam auf einem Pappkern und wurde von Klebestreifen zusammen
 category: filament
 tags: [filament, refill, pla]
 videoIds: [I-114]
-related: [ams-spule-leer]
+related: [ams-spule-leer, filament-umspulen]
 state: draft
+publishedAt: "2026-12-20"
 image: /media/filament-refill.webp
 imageAlt: "Rotes Filament als Refill auf einem Pappkern, noch mit mehreren Klebestreifen zusammengehalten"
 imageCaption: "Das Refill vor dem Einsetzen in die Spule. Die Klebestreifen halten die Wicklung noch zusammen."
@@ -22,8 +23,8 @@ context:
   - label: Reihenfolge
     value: Erst schließen, dann Klebestreifen lösen
 sources:
-  - title: "Düsenwissen auf YouTube"
-    url: https://www.youtube.com/@D%C3%BCsenwissen
+  - title: "Düsenwissen: Refill statt neue Spule"
+    url: https://www.youtube.com/watch?v=LfFOASkNak0
 ---
 
 ## Die Spule war noch da

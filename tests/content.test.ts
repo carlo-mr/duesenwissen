@@ -111,6 +111,13 @@ test('approved articles cannot link to drafts or claim an unpublished video', ()
 test('manual package approval releases only the reviewed article selection', () => {
   const { root, cleanup } = fixture();
   try {
+    // Eigener Testartikel mit unbestätigtem Video, unabhängig vom echten Veröffentlichungsstand
+    const draft = fs.readFileSync(path.join(root, 'content/articles/filament-refill.md'), 'utf8')
+      .replace('id: filament-refill', 'id: test-ohne-video').replace('slug: filament-refill-auf-spule-setzen', 'slug: test-ohne-video').replace('videoIds: [I-114]', 'videoIds: [I-TEST]');
+    fs.writeFileSync(path.join(root, 'content/articles/test-ohne-video.md'), draft);
+    const videos = JSON.parse(fs.readFileSync(path.join(root, 'content/videos.json'), 'utf8'));
+    videos.push({ id: 'I-TEST', title: 'Testvideo', url: null, format: 'Short', publishedAt: null, publicConfirmed: false });
+    fs.writeFileSync(path.join(root, 'content/videos.json'), JSON.stringify(videos));
     assert.deepEqual(candidateErrors(root), []);
     fs.mkdirSync(path.join(root, 'editorial'));
     const approval = { packageHash: packageHash(root), approvedBy: 'TEST FIXTURE', approvedAt: '2026-12-06', publicationRequested: true, legalReviewed: true, approvedArticleIds: candidateArticleIds(root) };
@@ -120,7 +127,7 @@ test('manual package approval releases only the reviewed article selection', () 
     fs.writeFileSync(path.join(root, 'editorial/release.json'), JSON.stringify(approval));
     assert.ok(releaseErrors(root).some((e) => e.includes('Rechtstexte') || e.includes('Datenschutz')));
     approval.legalReviewed = true;
-    approval.approvedArticleIds.push('filament-refill');
+    approval.approvedArticleIds.push('test-ohne-video');
     fs.writeFileSync(path.join(root, 'editorial/release.json'), JSON.stringify(approval));
     assert.ok(releaseErrors(root).some((e) => e.includes('Kein bestätigtes öffentliches Video')));
   } finally { cleanup(); }

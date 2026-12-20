@@ -6,5 +6,37 @@
   {
     "sourceId": "I-132", "action": "update", "articleId": "farbwechsel-abfall",
     "reason": "Als Ergänzung zum Farbwechsel-Abfall prüfen, sobald die Produktion abgeschlossen ist. Noch keine Ergebnisse übernehmen."
+  },
+  {
+    "sourceId": "I-114", "action": "update", "articleId": "filament-refill",
+    "reason": "Öffentliches Video seit 06.12.2026 bestätigt (Insights-Zuordnung, sicher). Artikel unverändert, Videolink statt Kanal-Link, in die Veröffentlichungsauswahl."
+  },
+  {
+    "sourceId": "I-140", "action": "update", "articleId": "reinigungsturm-duenne-schichten",
+    "reason": "Hinweis auf den Entwicklermodus ergänzt: wiederkehrende Zuschauerfrage, Einstellungsfenster per Screenshot belegt (KAR-05), Text wie in der freigegebenen KAR-05-Caption."
+  },
+  {
+    "sourceId": "I-097", "action": "create", "articleId": "effekt-platte-sternchen",
+    "reason": "Eigene Nutzerfrage (Plattentyp und Warnungen bei einer Fremd-Effekt-Platte), belegt durch Studio- und Geräteaufnahme vom 06.11.2026."
+  },
+  {
+    "sourceId": "I-186", "action": "create", "articleId": "filament-umspulen",
+    "reason": "Eigene Nutzerfrage (warum zweimal umspulen), nicht durch Refill oder AMS-Artikel abgedeckt. Erklärung des Nutzers, kein Testdruck."
+  },
+  {
+    "sourceId": "I-141", "action": "create", "articleId": "drucker-verschenken-zubehoer",
+    "reason": "Langform L15 als Ratgeber ohne Affiliate-Links und ohne Rabattcode. Aussagen aus der geschnittenen Tonspur (Take 3), Preise mit Stand Dezember 2026."
+  },
+  {
+    "sourceId": "I-190", "action": "create", "articleId": "skadis-stapel-petg-trennschicht",
+    "reason": "YouTube-Short seit 20.12.2026 öffentlich (Link vom Nutzer, öffentlich geprüft am 20.12.); Instagram lief vorab als Test-Reel 98 D (19.12.). In der Veröffentlichungsauswahl."
+  },
+  {
+    "sourceId": "I-159", "action": "skip", "articleId": "drucker-verschenken-zubehoer",
+    "reason": "Teaser zu L15 ohne eigene Frage; Inhalt steckt im L15-Artikel."
+  },
+  {
+    "sourceId": "I-123", "action": "skip", "articleId": "",
+    "reason": "Stop-Motion PAX nur als Instagram-Test-Reel, keine eigene Wissensfrage; das zugehörige Langform L13 ist noch nicht veröffentlicht."
   }
 ]
